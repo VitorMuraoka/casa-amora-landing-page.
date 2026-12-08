@@ -1,0 +1,129 @@
+.jeito {
+  background-color: #263225;
+  padding: 5rem 1.25rem;
+  color: #fffaf0;
+}
+
+.jeito_text {
+  display: flex;
+  align-items: last baseline;
+  justify-content: space-between;
+  gap: 1.5rem;
+  max-width: 85rem;
+  margin-inline: auto;
+}
+
+.jeito_eyebrow {
+  text-transform: uppercase;
+  color: #c8c9a5;
+  font:
+    700 clamp(0.8rem, 0.9vw, 1rem)/1.5 Arial,
+    sans-serif;
+  margin: 0 0 1rem;
+  letter-spacing: 0.2em;
+}
+
+.jeito_title {
+  font-family: Georgia, serif;
+  font-size: clamp(3rem, 5.5vw, 5rem);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+  max-width: 35rem;
+  margin: 0;
+}
+
+.jeito_description {
+  font-size: clamp(1.125rem, 1.3vw, 1.5rem);
+  line-height: 1.7;
+  display: none;
+  max-width: 20rem;
+  margin: 0;
+  flex-shrink: 0; /* Impede que o texto encolha em telas menores */
+}
+
+/*galeria de imagens*/
+
+.jeito_images {
+  max-width: 85rem;
+  margin-inline: auto;
+  margin-top: 2rem;
+}
+.jeito_images-grid {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.jeito_image {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1.4rem;
+  aspect-ratio: 3 / 4;
+  grid-column: span 1;
+  margin: 0;
+}
+
+.jeito_image--featured {
+  grid-column: span 2;
+  aspect-ratio: 4 / 5;
+}
+
+.jeito_images-grid img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 700ms ease;
+}
+
+.jeito_image:hover img {
+  transform: scale(1.03);
+}
+
+.jeito_overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.4), transparent);
+}
+
+.jeito_caption {
+  position: absolute;
+  bottom: 0;
+  padding: 1rem;
+  font-size: clamp(0.8rem, 0.9vw, 1rem);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+}
+@media (min-width: 768px) {
+  .jeito {
+    padding: 7rem 2.5rem;
+  }
+
+  .jeito_description {
+    text-align: right;
+    display: block;
+  }
+  .jeito_images-grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .jeito_image {
+    grid-column: span 6;
+    aspect-ratio: 16 / 9;
+  }
+
+  .jeito_image--featured {
+    grid-column: span 6;
+    grid-row: span 2;
+    aspect-ratio: auto;
+    min-height: 680px;
+  }
+
+  .jeito_caption {
+    padding: 1.5rem;
+  }
+}

@@ -1,0 +1,87 @@
+/* Sobrepõe o cabeçalho à foto da apresentação. */
+#cabecalho {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 10;
+}
+
+.menu {
+  box-sizing: border-box; /* o padding e a borda estão incluídos no width e height  */
+  max-width: 90rem; /*relativo ao tamanho da raiz do documento*/
+  margin-inline: auto; /*margem na direção de leitura da linha*/
+  padding: 1.5rem 1.25rem;
+  display: flex; /*flexbox é um modelo de layout que permite distribuir elementos de forma flexível e responsível*/
+  align-items: center; /*alinha os itens no eixo transversal (vertical)*/
+  justify-content: space-between; /*distribui os itens no eixo principal (horizontal) com espaço entre eles*/
+  color: white; /*mudar para branco*/
+  gap: 1rem;
+  font-family: Arial, sans-serif;
+}
+
+.menu a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.menu__marca {
+  font-family: Georgia, serif;
+  font-size: clamp(1.5rem, 2vw, 2rem);
+  line-height: 1;
+  letter-spacing: -0.04em;
+  white-space: nowrap; /*Impede a quebra de linha*/
+}
+
+.menu__links {
+  display: none; /* Esconde os links do menu em telas pequenas */
+  /*o display: none esconde completamente um elemento da tela e remove o espaço que ele ocupava no layout*/
+  align-items: center; /*alinha os itens no eixo transversal (vertical)*/
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none; /*remove os marcadores da lista*/
+  font-size: clamp(0.9rem, 1vw, 1.125rem);
+}
+
+.menu__links a:hover {
+  text-decoration: underline; /*mexer no hover style mais tarde: fazer com 'sombra'*/
+  text-underline-offset: 0.25em;
+}
+
+.menu__contato {
+  padding: 0.5rem 1rem;
+  border: 1px solid rgb(255 255 255 / 60%);
+  border-radius: 999px;
+  font-size: clamp(0.85rem, 0.9vw, 0.95rem);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.menu__contato:hover {
+  background-color: white;
+  color: #4d1f2d;
+}
+
+.menu a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+/* A partir desta largura, os três links aparecem no meio. */
+@media (min-width: 48rem) {
+  .menu {
+    padding-inline: 2.5rem;
+  }
+  .menu__marca {
+    font-size: clamp(2rem, 2.5vw, 2.75rem);
+  }
+
+  .menu__links {
+    display: flex; /* Mostra os links do menu em telas maiores */
+    font-size: clamp(1rem, 1.3vw, 1.375rem);
+  }
+
+  .menu__contato {
+    font-size: clamp(0.9rem, 1vw, 1.125rem);
+  }
+}

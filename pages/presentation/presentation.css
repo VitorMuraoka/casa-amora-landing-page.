@@ -1,0 +1,88 @@
+.presentation {
+  display: grid;
+  align-items: center; /* Centraliza o conteúdo verticalmente */
+  box-sizing: border-box;
+  min-height: 60vh;
+  padding: 8rem 1.5rem 3rem; /* Adiciona espaçamento interno para o conteúdo da seção: tip, rigth, bottom, left */
+  color: white;
+
+  background-image:
+    linear-gradient(rgb(0 0 0 / 40%), rgb(0 0 0 / 40%)),
+    url("../../public//images/mesa-familia.png");
+  background-size: cover; /* Faz a imagem de fundo cobrir toda a área da seção */
+  background-position: center; /* Centraliza a imagem de fundo */
+  background-repeat: no-repeat; /* Evita que a imagem de fundo se repita */
+}
+
+.presentation_conteudo {
+  width: 100%;
+  max-width: 85rem; /* Limita a largura máxima do conteúdo */
+  margin-inline: auto; /* Centraliza o conteúdo horizontalmente */
+  color: #fffaf0; /* Define a cor do texto como branco */
+  margin-top: 2rem;
+}
+
+.presentation_local {
+  margin: 0 0 1rem;
+  font:
+    600 clamp(0.8rem, 1vw, 1rem)/1.5 Arial,
+    sans-serif;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: #ebe1c5;
+}
+
+.presentation_titulo {
+  max-width: 48rem;
+  margin: 0 0 1rem;
+  font-family: Georgia, serif;
+  font-size: clamp(2.5rem, 7vw, 7.5rem);
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: -0.055em;
+}
+
+.presentation_titulo span {
+  font-style: italic;
+}
+
+.presentation_rodape {
+  display: flex;
+  flex-direction: column; /* Organiza os itens do rodapé em uma coluna */
+  gap: 1.25rem; /* Adiciona espaçamento entre os itens do rodapé */
+  margin-top: 2rem;
+  justify-content: space-between; /* Centraliza os itens do rodapé horizontalmente */
+}
+
+.presentation_descricao {
+  margin: 0 0 1rem;
+  font:
+    clamp(1rem, 1.25vw, 1.25rem)/1.6 Arial,
+    sans-serif;
+}
+
+.presentation_botao {
+  display: inline-flex; /* Permite que o botão tenha dimensões e margens */
+  align-items: center; /* Alinha o conteúdo do botão verticalmente */
+  justify-content: center; /* Centraliza o conteúdo do botão horizontalmente */
+  padding: 0.9rem 1.4rem; /* Adiciona espaçamento interno ao botão */
+  border: 1px solid rgb(255 255 255 / 60%); /* Define a borda do botão com transparência */
+  border-radius: 999px; /* Arredonda completamente os cantos do botão */
+  font:
+    600 clamp(1rem, 1.1vw, 1.125rem)/1.4 Arial,
+    sans-serif;
+  background: #6c263e; /* Define a cor de fundo do botão */
+  gap: 0.75rem; /* Adiciona espaçamento entre o ícone e o texto do botão */
+  color: #fffaf0; /* Define a cor do texto do botão como branco */
+  text-decoration: none; /* Remove o sublinhado do link */
+  max-height: 3.5rem; /* Define a altura máxima do botão */
+}
+
+@media (min-width: 768px) {
+  .presentation_rodape{
+    flex-direction: row;
+  }
+  .presentation_descricao{
+    max-width: 30rem;
+  }
+}

@@ -1,0 +1,253 @@
+.orcamento {
+  padding: 5rem 1.25rem;
+  background-color: #f4efe5;
+  color: #2d382b;
+}
+
+.orcamento_conteudo {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  max-width: 85rem;
+  margin-inline: auto;
+}
+
+.orcamento_text {
+  display: flex;
+  flex-direction: column;
+}
+
+.orcamento_eyebrow {
+  margin: 0 0 1rem;
+  font-size: clamp(0.9rem, 1vw, 1.125rem);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: #6c263e;
+}
+
+.orcamento_title {
+  font-family: Georgia, serif;
+  font-size: clamp(2.75rem, 5vw, 5rem);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
+  color: #302f28;
+  margin: 0;
+}
+
+.orcamento_description {
+  max-width: 28rem;
+  margin-top: 1.5rem;
+  color: #62695d;
+  font-size: clamp(1.1rem, 1.25vw, 1.375rem);
+  line-height: 1.7;
+}
+.orcamento_contact {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #d6cdbb;
+}
+.orcamento_contact-title {
+  font-size: clamp(1.125rem, 1.3vw, 1.5rem);
+  font-weight: 700;
+}
+.orcamento_contact-description {
+  margin-top: 0.25rem;
+  color: #747b6f;
+  font-size: clamp(1rem, 1.1vw, 1.25rem);
+}
+
+.orcamento_contact-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background-color: #dde0c2;
+  color: #35402f;
+  font-size: 1.5rem;
+}
+
+.orcamento_form {
+  padding: 1.25rem;
+  border-radius: 2rem;
+  background-color: #fbf8f1;
+  box-shadow: 0 20px 70px rgba(53, 47, 33, 0.08);
+}
+.orcamento_services {
+  min-width: 0;
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+.field-label {
+  display: block;
+  margin-bottom: 0.75rem;
+  color: #596253;
+  font-size: clamp(0.875rem, 0.95vw, 1rem);
+  font-weight: 600;
+}
+.orcamento_options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+/* Esconde visualmente os radios, mantendo-os acessíveis */
+.orcamento_options input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+.orcamento_options label {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.625rem 1rem;
+  border: 1px solid #d8d0c0;
+  border-radius: 999px;
+  color: #5a6155;
+  font-size: clamp(0.875rem, 0.95vw, 1rem);
+  cursor: pointer;
+  transition:
+    background-color 200ms ease,
+    color 200ms ease,
+    border-color 200ms ease;
+}
+.orcamento_options input:checked + label {
+  border-color: #6c263e;
+  background-color: #6c263e;
+  color: #fffaf0;
+}
+.orcamento_options input:focus-visible + label {
+  outline: 2px solid #6c263e;
+  outline-offset: 3px;
+}
+
+.orcamento_fields {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 1.75rem;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+  min-width: 0;
+}
+.field input,
+.field select {
+  width: 100%;
+  min-width: 0;
+  padding: 0.9rem 1rem;
+  border: 1px solid #d8d0c0;
+  border-radius: 0.75rem;
+  background-color: transparent;
+  color: #2d382b;
+  font: inherit;
+  font-size: clamp(0.875rem, 0.95vw, 1rem);
+  outline: none;
+  transition: border-color 200ms ease;
+  display: block;
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  height: 3.2rem;
+  box-sizing: border-box;
+  padding: 0 1rem;
+}
+
+.field input:focus,
+.field select:focus {
+  border-color: #6c263e;
+}
+
+.field input::placeholder {
+  color: #999b90;
+}
+
+.field select {
+  cursor: pointer;
+}
+
+/* DATA INDEFINIDA */
+
+.quote__undecided {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+  color: #62695d;
+  font-size: clamp(0.875rem, 0.95vw, 1rem);
+  cursor: pointer;
+}
+
+.quote__undecided input {
+  width: 1rem;
+  height: 1rem;
+  accent-color: #6c263e;
+  cursor: pointer;
+}
+
+/* BOTÃO */
+
+.quote__submit {
+  flex-direction: row-reverse;
+  gap: 0.75rem;
+  width: 100%;
+  margin-top: 2rem;
+  cursor: pointer;
+  display: inline-flex; /* Permite que o botão tenha dimensões e margens */
+  align-items: center; /* Alinha o conteúdo do botão verticalmente */
+  justify-content: center; /* Centraliza o conteúdo do botão horizontalmente */
+  padding: 0.9rem 1.4rem; /* Adiciona espaçamento interno ao botão */
+  border: 1px solid rgb(255 255 255 / 60%); /* Define a borda do botão com transparência */
+  border-radius: 999px; /* Arredonda completamente os cantos do botão */
+  font:
+    600 1rem/1.4 Arial,
+    sans-serif;
+  background: #6c263e; /* Define a cor de fundo do botão */
+  gap: 0.75rem; /* Adiciona espaçamento entre o ícone e o texto do botão */
+  color: #fffaf0; /* Define a cor do texto do botão como branco */
+  text-decoration: none; /* Remove o sublinhado do link */
+  max-height: 3.5rem; /* Define a altura máxima do botão */
+}
+
+.quote__submit i {
+  font-size: 1.25rem;
+}
+
+.quote__disclaimer {
+  margin-top: 1rem;
+  color: #858b80;
+  font-size: clamp(0.8rem, 0.9vw, 0.95rem);
+  line-height: 1.7;
+  text-align: center;
+}
+
+@media (min-width: 640px) {
+  .orcamento_fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1024px) {
+  .orcamento {
+    padding: 7rem 2.5rem;
+  }
+
+  .orcamento_conteudo {
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 6rem;
+  }
+
+  .orcamento_form {
+    padding: 2.25rem;
+  }
+}

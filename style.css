@@ -1,0 +1,10 @@
+html {
+  font-size: clamp(100%, calc(96% + 0.25vw), 112.5%);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font: 1rem/1.6 Arial, sans-serif;
+  /* Remove a margem padrão do navegador: o body tem uma margem padrão de 8px */
+}

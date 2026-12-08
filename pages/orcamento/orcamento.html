@@ -1,0 +1,152 @@
+<section class="orcamento">
+  <div class="orcamento_conteudo">
+    <!-- BLOCO DE APRESENTAÇÃO -->
+
+    <div class="orcamento_text">
+      <p class="orcamento_eyebrow">Vamos celebrar?</p>
+
+      <h2 class="orcamento_title">Conte um pouco sobre sua festa.</h2>
+
+      <p class="orcamento_description">
+        Leva menos de dois minutos. No WhatsApp, você revisa a mensagem e
+        conversa diretamente com a nossa equipe.
+      </p>
+
+      <hr class="divisor" />
+
+      <div class="orcamento_contact">
+        <span class="orcamento_contact-icon">
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+        </span>
+
+        <div>
+          <p class="orcamento_contact-title">Resposta humana, sem robô.</p>
+
+          <p class="orcamento_contact-description">
+            Atendimento de segunda a sábado.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- FORMULÁRIO -->
+
+    <form class="orcamento_form" id="orcamento_id">
+      <!-- SERVIÇOS -->
+
+      <fieldset class="orcamento_services">
+        <legend class="field-label">Serviço escolhido</legend>
+
+        <div class="orcamento_options">
+          <input
+            type="radio"
+            name="service"
+            id="service-lunch"
+            value="Almoço em família"
+            checked
+          />
+
+          <label for="service-lunch"> Almoço em família </label>
+
+          <input
+            type="radio"
+            name="service"
+            id="service-party"
+            value="Aniversário"
+          />
+
+          <label for="service-party"> Aniversário </label>
+
+          <input
+            type="radio"
+            name="service"
+            id="service-event"
+            value="Confraternização"
+          />
+
+          <label for="service-event"> Confraternização </label>
+        </div>
+      </fieldset>
+
+      <!-- CAMPOS DO FORMULÁRIO -->
+
+      <div class="orcamento_fields">
+        <label class="field" for="event-type">
+          <span class="field-label"> Tipo de evento </span>
+
+          <select id="event-type" name="eventType" required>
+            <option value="" disabled selected>Selecione</option>
+
+            <option value="Aniversário">Aniversário</option>
+
+            <option value="Casamento">Casamento</option>
+
+            <option value="Evento corporativo">Evento corporativo</option>
+
+            <option value="Encontro em família">Encontro em família</option>
+
+            <option value="Outro">Outro</option>
+          </select>
+        </label>
+
+        <label class="field" for="neighborhood">
+          <span class="field-label"> Bairro </span>
+
+          <input
+            id="neighborhood"
+            name="neighborhood"
+            type="text"
+            placeholder="Ex.: Vila Mariana"
+            required
+          />
+        </label>
+
+        <label class="field" for="event-date">
+          <span class="field-label"> Data </span>
+
+          <input id="event-date" name="date" type="date" />
+        </label>
+
+        <label class="field" for="guests">
+          <span class="field-label"> Quantidade de convidados </span>
+
+          <input
+            id="guests"
+            name="guests"
+            type="number"
+            min="1"
+            placeholder="Ex.: 45"
+            required
+          />
+        </label>
+      </div>
+
+      <!-- DATA INDEFINIDA -->
+
+      <label class="quote__undecided" for="undecided-date">
+        <input
+          type="checkbox"
+          id="undecided-date"
+          name="undecidedDate"
+          value="Sim"
+        />
+
+        <span> Ainda estou decidindo a data </span>
+      </label>
+
+      <!-- BOTÃO -->
+
+      <button type="submit" class="primary-button quote__submit">
+        <span aria-hidden="true">↗</span>
+        Continuar no WhatsApp
+        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+      </button>
+
+      <!-- AVISO -->
+
+      <p class="quote__disclaimer">
+        Ao continuar, nenhuma mensagem será enviada automaticamente.
+      </p>
+    </form>
+  </div>
+</section>
