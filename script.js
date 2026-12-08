@@ -4,12 +4,14 @@ import navigation from "./components/navigation.html?raw";
 import services from "./pages/services/services.html?raw"; //importo o conteúdo do arquivo services.html como uma string
 import jeito from "./pages/jeito/jeito.html?raw";
 import orcamento from "./pages/orcamento/orcamento.html?raw";
+import footer from "./components/footer/footer.html?raw";
 //importacao dos arquivos CSS para estilizar os componentes e páginas
 import "./components/navigation.css";
 import "./pages/presentation/presentation.css";
 import "./pages/services/services.css";
 import "./pages/jeito/jeito.css";
 import "./pages/orcamento/orcamento.css";
+import "./components/footer/footer.css";
 //renderizacao do conteúdo das páginas e componentes no index.html
 document.querySelector("#presentation").innerHTML = presentation; //querySelector é utilizado para selecionar o elemento com o id "presentation" e innerHTML é utilizado p
 //elementos HTML com base em seu id, classes, tipos, atributos, etc...
@@ -17,7 +19,7 @@ document.querySelector("#cabecalho").innerHTML = navigation;
 document.querySelector("#services").innerHTML = services;
 document.querySelector("#jeito").innerHTML = jeito;
 document.querySelector("#orcamento").innerHTML = orcamento;
-
+document.querySelector("#footer").innerHTML = footer;
 const form = document.querySelector("#orcamento_id");
 
 form.addEventListener("submit", (event) => {
